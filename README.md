@@ -3,7 +3,7 @@
 *Formerly **WavMasta**. Same app, new name: your settings, presets and projects carry over.*
 
 [![License](https://img.shields.io/badge/license-Skynr_Master_License-blue?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.0-8B5CF6?style=flat-square)](https://skynrlabs.com/master/)
+[![Version](https://img.shields.io/badge/version-3.0.2-8B5CF6?style=flat-square)](https://skynrlabs.com/master/)
 [![skynrlabs.com](https://img.shields.io/badge/skynrlabs.com-%2424.99-8B5CF6?style=flat-square)](https://skynrlabs.com/master/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-get_it-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NBM4FQGLK8V)
 [![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.com/master/)
@@ -15,13 +15,15 @@
   <a href="https://apps.microsoft.com/detail/9NBM4FQGLK8V"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 </p>
 
-**$24.99** at [skynrlabs.com](https://skynrlabs.com/master/) for Windows, Mac and Linux, with **35% off at launch ($16.24) until January 4, 2027**. Also on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) (signed by Microsoft, updates itself) and the [KVR Marketplace](https://www.kvraudio.com/marketplace/skynr-master-by-skynr-labs). Pay once: every update is free. Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $21.99 at launch.
+**$24.99** at [skynrlabs.com](https://skynrlabs.com/master/) for Windows, Mac and Linux, with **35% off ($16.24) until January 4, 2027**. Also on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) (signed by Microsoft, updates itself) and the [KVR Marketplace](https://www.kvraudio.com/marketplace/skynr-master-by-skynr-labs). Pay once: every update is free. Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $21.99 until January 4, 2027, then $27.99.
 
-**Already own Skynr Master or WavMasta? 3.0 is a free update.**
+**Already own Skynr Master or WavMasta? 3.0.2 is a free update.**
+
+🎛️ **Mix in a DAW?** [Skynr Master Live](#skynr-master-live-the-plugin) is the mastering chain as a plugin, sold separately.
 
 🎧 **Try it free first.** The free demo is on [skynrlabs.com](https://skynrlabs.com/master/) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). Check, every repair, cleanup and mastering setting and Before/After work in full. Saved masters have a soft chime in them, it masters up to 3 songs at a time, and reference matching and album mode are in the full version.
 
-![Skynr Master 3.0](docs/screenshot.png)
+![Skynr Master](docs/screenshot.png)
 
 **More:** [skynrlabs.com/master](https://skynrlabs.com/master/) &nbsp;·&nbsp; [Blog](https://skynrlabs.com/blog/) &nbsp;·&nbsp; [Support and FAQ](https://skynrlabs.com/support/) &nbsp;·&nbsp; [Contact](https://skynrlabs.com/contact/?app=master) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@skynrlabs) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/skynrlabs/)
 
@@ -45,7 +47,17 @@ Skynr Master does the standard mastering steps in one window, tells you in plain
 
 ---
 
-## 🆕 New in 3.0
+## 🆕 New in 3.0.2
+
+- ⚖️ **A fairer Before**: with a quiet mix, Before could play quieter than After, even with **Match loudness** on. Now they play at the same loudness, so you hear only what the mastering changed
+- 💿 **Keep quiet songs quieter**: a new **Album mode** option, so a ballad still sounds like a ballad next to the loud songs
+- 🎵 **MP3 and AAC under the ceiling**: each file is checked as a player will hear it, and corrected if converting pushed a peak over
+- 📤 **WAVs in the format Spotify asks for**, and cleaner highs when converting to 44.1 or 48 kHz
+- 🔊 **Surround files** keep every channel when mixed down to stereo, including the vocal in the centre
+- 🧲 **Steadier glue**: the left and right sides are compressed together, so the stereo image stays put
+- 🔍 **A smarter Check**: it no longer mistakes a held organ note for a whine
+
+## New in 3.0
 
 - 🌈 **See every problem**: a **Spectrogram** view above the player shows hum as a steady line, clicks as thin streaks and hiss as a haze
 - 📈 **See your EQ land**: the song's spectrum behind the EQ curve reshapes as you drag a band, with the song as it came dotted beneath, and the meters' spectrum follows the master as it plays
@@ -75,7 +87,7 @@ Skynr Master does the standard mastering steps in one window, tells you in plain
 - ▶️ **Fair Before and After**: the loudest 20 seconds on repeat or the whole song at equal loudness; switch mid-song and it carries on from the same spot. **Loop A–B**, **Mono**, and zoom in on any part of the waveform or spectrogram
 - 💾 **Formats**: WAV 24-bit (for distributors), WAV 16-bit with dither (CD), FLAC, MP3 320, and AAC or Apple Lossless (.m4a) when ffmpeg is installed. Save at 44.1 or 48 kHz, with the song's title, artist and cover art kept
 - 🎛️ **Your own sounds**: save a song's settings under a name and use them on any song; **Suno song** is a ready-made starting point for AI songs
-- 📦 **Batch and albums**: drop a whole folder; **Apply to all songs** copies one sound to the rest. **Album mode** matches the songs' tone and loudness so the record plays as one
+- 📦 **Batch and albums**: drop a whole folder; **Apply to all songs** copies one sound to the rest. **Album mode** matches the songs' tone and loudness so the record plays as one, with **Keep quiet songs quieter** to let a ballad stay softer
 - 📮 **Prepare Release**: everything a distributor asks for in one folder: masters in the formats you pick, promo excerpts, tags, cover art and a mastering report
 - 📋 **A report for every master**: **History** shows what was found, what was changed, how the master measures and what streaming services will do to it
 - 🗂️ **Projects**: save the whole session (songs, sounds, loop markers) as a `.skynrmaster` project and pick it up later (older `.wavmasta` projects still open)
@@ -89,6 +101,25 @@ Skynr Master does the standard mastering steps in one window, tells you in plain
 <tr><td width="50%"><img src="docs/shot-eq.png" alt="The 12-band EQ over the song's spectrum"><br><sub>An EQ you can grab, over your song's spectrum</sub></td><td width="50%"><img src="docs/shot-limiter.png" alt="Limiter controls"><br><sub>Limiter styles, ceiling and soft clip</sub></td></tr>
 <tr><td width="50%"><img src="docs/shot-streaming.png" alt="Hear it on Spotify"><br><sub>Hear it the way Spotify will play it</sub></td><td width="50%"><img src="docs/shot-release.png" alt="Prepare Release"><br><sub>Prepare Release for your distributor</sub></td></tr>
 </table>
+
+---
+
+## Skynr Master Live, the plugin
+
+![Skynr Master Live](docs/skynr-master-live.png)
+
+**[Skynr Master Live](https://skynrlabs.com/live/)** puts the mastering chain on your DAW's master bus, so you hear the finished song while you're still mixing it.
+
+- **It sets the loudness for you.** Play the loudest 30 seconds to get going, or the whole song to make it exact, and it lands on your target: -14 LUFS for streaming, or any level you choose. Change a setting and the loudness follows
+- **Warm, Balanced and Bright** styles, a 12-band EQ over your song's live spectrum, Glue, Punch, stereo width and a true-peak limiter
+- **Before and After at the same loudness**, A/B, a mono check, and meters for loudness, true peak and loudness range
+- **The same sound engine as the app**, and the same saved sounds
+
+It runs on Windows, Mac and Linux as VST3 and CLAP, plus an Audio Unit for Logic Pro and GarageBand. There's no AAX version, so it doesn't run in Pro Tools.
+
+**$29.99** once, every update free, from [itch.io](https://skynrlabs.itch.io/skynr-master-live) or the [KVR Marketplace](https://www.kvraudio.com/marketplace/skynr-master-live-by-skynr-labs). The free demo has every feature and no time limit, with a soft chime every 45 seconds.
+
+**Plugin or app?** The plugin is for mastering while you mix. The app is for finished songs: it finds and repairs problems, matches a reference song, masters whole albums and prepares your release.
 
 ---
 
@@ -188,6 +219,7 @@ On a Mac, use `⌘` instead of `Ctrl`.
 | **Check** reports clipping | Turn on **Repair clipping**, or better, export the mix a few dB quieter and master that. |
 | A hum or buzz is still there | Hum removal catches steady tones. A buzz that comes and goes, or changes pitch, needs fixing in the mix. |
 | Crackles or distortion after uploading | Lower the **Ceiling** to -2.0 dBTP and master again. |
+| **Skynr Master Live** doesn't show up in your DAW | Rescan plugins, then look under **Skynr Labs**. The [support page](https://skynrlabs.com/support/#live) lists the folders your DAW should scan, and more plugin help. |
 | No sound when pressing Before or After | Check the speaker picked at the right of **Hear it on**, your system volume and that headphones or speakers are connected. Pick **System default** if the device you chose was unplugged. |
 
 Still stuck? [Open an issue](https://github.com/skynrlabs/SkynrMaster/issues) with your settings and, if you can share it, a short clip of the song.
@@ -208,7 +240,7 @@ Skynr Master is made by one person. If it saves you time, you can buy it at [sky
 
 ## 🐞 Bugs and ideas
 
-Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/SkynrMaster/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=master&kind=bug) on skynrlabs.com. This repo is where Skynr Master is released and supported; the source code itself is private.
+Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/SkynrMaster/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=master&kind=bug) on skynrlabs.com. This repo is where Skynr Master and Skynr Master Live are supported; the source code itself is private.
 
 ## 🔒 Security
 
